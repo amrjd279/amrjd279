@@ -123,13 +123,6 @@
 
 <table>
 <tr>
-<td align="center" width="150">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cisco/cisco-original.svg" width="50"/>
-
-**Cisco**
-
-</td>
 
 <td align="center" width="150">
 
