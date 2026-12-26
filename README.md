@@ -13,22 +13,6 @@
 
 ---
 
-## 👨‍💻 À propos de moi
-
-🎓 Je suis étudiant en **Bachelier Informatique – Option Développement** à la **HEH – Sciences et Technologies**.
-
-💻 Je m'intéresse particulièrement au **développement web**, à la **programmation**, aux **bases de données**, aux **réseaux** et aux nouvelles technologies.
-
-🚀 Mon objectif est de continuer à progresser en développant des projets concrets et en transformant des idées en applications fonctionnelles.
-
-🧠 Mon parcours m'a appris à être **persévérant, rigoureux, autonome et adaptable**.
-
-💡 J'aime comprendre **comment les choses fonctionnent**, résoudre des problèmes et apprendre de nouvelles technologies.
-
-🎯 Je suis ouvert aux **projets, collaborations, stages et opportunités dans le domaine informatique**.
-
----
-
 # 🛠️ Technologies & Compétences
 
 ## 💻 Langages de programmation
@@ -68,15 +52,6 @@
 </td>
 </tr>
 </table>
-
-### 📊 Niveau actuel
-
-```text
-Python        ███████████░░░░░░░░░  55%
-Java          ██████████████░░░░░░  75%
-JavaScript    ██████████████░░░░░░  75%
-PHP           ████████████░░░░░░░░  60%
-```
 
 ---
 
@@ -118,15 +93,6 @@ PHP           ████████████░░░░░░░░  60%
 </tr>
 </table>
 
-### 📊 Niveau actuel
-
-```text
-HTML5         ███████████████████░  90%
-CSS3          █████████████████░░░  85%
-JavaScript    ███████████░░░░░░░░░  65%
-React         █████████████░░░░░░░  70%
-```
-
 ---
 
 # 🗄️ Bases de données
@@ -150,10 +116,6 @@ React         █████████████░░░░░░░  70%
 </td>
 </tr>
 </table>
-
-```text
-SQL / Bases de données    ██████████████░░░░░░  70%
-```
 
 ---
 
@@ -195,14 +157,6 @@ SQL / Bases de données    ██████████████░░░�
 </tr>
 </table>
 
-```text
-Réseaux             ██████████░░░░░░░░░░  75%
-Linux               █████████████░░░░░░░  65%
-Docker              ████████████░░░░░░░░  60%
-Kubernetes          ██████████░░░░░░░░░░  50%
-Windows Server      ███████████░░░░░░░░░  60%
-```
-
 ---
 
 # 🔧 Outils
@@ -240,17 +194,6 @@ Windows Server      ███████████░░░░░░░░░
 
 ---
 
-# 🎯 Objectifs
-
-```text
-[████████████████████] Développement Web
-[██████████████████░░] Python
-[████████████████░░░░] Java
-[██████████████░░░░░░] Bases de données
-[██████████░░░░░░░░░░] Réseaux
-[██████████░░░░░░░░░░] Docker
-[██████████░░░░░░░░░░] Kubernetes
-```
 
 ### 🚀 Ce que je veux continuer à apprendre
 
