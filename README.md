@@ -31,12 +31,12 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 **Langages de programmation**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,php" alt="Langages" />
+  <img src="https://skillicons.dev/icons?i=python,java,php" alt="Langages" />
 </p>
 
 **Développement Web**
 <p>
-  <img src="https://skillicons.dev" alt="Développement Web" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,réact"" alt="Développement Web" />
 </p>
 
 **Bases de données**
