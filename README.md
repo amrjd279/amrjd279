@@ -60,7 +60,7 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 **Environnement & Outils**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Outils" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,sublimtext" alt="Outils" />
 </p>
 
 ---
