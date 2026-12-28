@@ -18,53 +18,31 @@
 ## 💻 Langages de programmation
 
 
-<td align="center" width="120">
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50"/>
 
 **Python**
-
-</td>
-
-<td align="center" width="120">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50"/>
 
 **Java**
 
-</td>
-
-<td align="center" width="120">
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/>
 
 **JavaScript**
-
-</td>
-
-<td align="center" width="120">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50"/>
 
 **PHP**
 
-</td>
-</tr>
-</table>
-
 ---
 
 # 🌐 Développement Web
 
-<table>
-<tr>
 <td align="center" width="130">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50"/>
 
 **HTML5**
-
-</td>
 
 <td align="center" width="130">
 
@@ -72,64 +50,35 @@
 
 **CSS3**
 
-</td>
-
-<td align="center" width="130">
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/>
 
 **JavaScript**
-
-</td>
-
-<td align="center" width="130">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/>
 
 **React**
 
-</td>
-</tr>
-</table>
-
 ---
 
 # 🗄️ Bases de données
 
-<table>
-<tr>
 <td align="center" width="150">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50"/>
 
 **MySQL**
 
-</td>
-
-<td align="center" width="150">
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="50"/>
 
 **SQLite**
-
-</td>
-</tr>
-</table>
 
 ---
 
 # 🌐 Réseaux & Infrastructure
 
-<table>
-<tr>
-
-<td align="center" width="150">
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="50"/>
 
 **Linux**
-
-</td>
 
 <td align="center" width="150">
 
@@ -137,15 +86,9 @@
 
 **Docker**
 
-</td>
-
-<td align="center" width="150">
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="50"/>
 
 **Kubernetes**
-
-</td>
 
 ---
 
