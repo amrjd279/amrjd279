@@ -1,7 +1,5 @@
 <h1 align="center">👍🏽 Hello, It's Amr </h1>
 
-<h3 align="center">Étudiant en Bachelier Informatique | Développement Web & Logiciel | Conception d’applications </h3>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/amr-jaddad-605737395/">
     <img src="https://img.shields.io/badge/LinkedIn-Amr%20Jaddad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
