@@ -27,15 +27,6 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 ---
 
-### 🚀 Projets significatifs
-
-* **EduCoach** *(Python, FastAPI, Google Gemini, RAG)* : Application de tutorat intelligent transformant des supports de cours (PDF, audio, vidéo) en parcours de révision adaptatifs avec évaluation automatisée des réponses.
-* **RegiMenu** *(Développement Web avancé, Scrum)* : Application web évolutive conçue en binôme selon les pratiques professionnelles de génie logiciel (architecture modulaire, tests, sprints).
-* **Infrastructure Intranet d'entreprise** *(AWS, GNU/Linux, Prometheus, Grafana)* : Déploiement sécurisé d'une infrastructure complète (HTTP/FTPS, DNS Round Robin, OpenVPN, supervision centralisée et automatisation).
-* **La Boîte à Composants** *(PHP MVC, MariaDB, Linux, Windows Server)* : Application de gestion de stock et de commandes avec sécurité applicative renforcée (protection CSRF, requêtes préparées) et segmentation réseau VLAN.
-
----
-
 ### 🛠️ Stack technique
 
 **Langages de programmation**
