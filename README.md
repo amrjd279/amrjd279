@@ -1,174 +1,105 @@
-<div align="center">
-
-# 👋 Yooo, It's **Amr**
-
-### 💻 Étudiant en Informatique · Développeur Web en devenir · Passionné par la technologie
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Bienvenue+sur+mon+profil+GitHub+%F0%9F%91%8B;Je+d%C3%A9veloppe+des+solutions+web+%F0%9F%92%BB;J%27apprends+chaque+jour+de+nouvelles+technologies+%F0%9F%9A%80;Code+%7C+Learn+%7C+Build+%7C+Improve+%F0%9F%94%A5" alt="Typing SVG" />
-
-<br>
-
-
-</div>
-
----
-
-# 🛠️ Technologies & Compétences
-
-## 💻 Langages de programmation
-
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50"/>
-
-**Python**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50"/>
-
-**Java**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/>
-
-**JavaScript**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50"/>
-
-**PHP**
-
----
-
-# 🌐 Développement Web
-
-<td align="center" width="130">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50"/>
-
-**HTML5**
-
-<td align="center" width="130">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50"/>
-
-**CSS3**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/>
-
-**JavaScript**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50"/>
-
-**React**
-
----
-
-# 🗄️ Bases de données
-
-<td align="center" width="150">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50"/>
-
-**MySQL**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="50"/>
-
-**SQLite**
-
----
-
-# 🌐 Réseaux & Infrastructure
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="50"/>
-
-**Linux**
-
-<td align="center" width="150">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50"/>
-
-**Docker**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="50"/>
-
-**Kubernetes**
-
----
-
-# 🔧 Outils
+AMR JADDAD
+Étudiant en informatique | Développeur Web Junior | Passionné de technologies
 
 <p align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Software+Development;Web+Technologies;Continuous+Learning;Innovation+%26+Problem+Solving" alt="Professional introduction" />
 </p>
 
----
+👨‍💻 À propos de moi
 
-# 🔥 Activité GitHub
+Étudiant en informatique, passionné par le développement logiciel, les technologies web et l'univers du numérique.
 
-<div align="center">
+Animé par la curiosité, la rigueur et la volonté d'apprendre, je m'investis dans le développement de mes compétences techniques à travers la pratique, la réalisation de projets et l'exploration de nouvelles technologies.
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=amrjd279&theme=tokyonight" alt="GitHub Streak"/>
+Je m'intéresse particulièrement à la conception et au développement d'applications web, à la programmation ainsi qu'aux systèmes et infrastructures informatiques.
 
-</div>
+Mon ambition : mettre mes compétences au service de projets concrets, enrichir mon expérience professionnelle et contribuer à la réalisation de solutions innovantes à forte valeur ajoutée.
 
----
+🛠️ Compétences techniques
+Langages de programmation
 
-# 🐍 Mes contributions
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,javascript,php" />
+</p>
 
-<div align="center">
+Développement Web
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-</div>
+Bases de données
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
 
+Systèmes, réseaux et infrastructure
 
-### 🚀 Ce que je veux continuer à apprendre
+<p>
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes" />
+</p>
 
-- 🐳 Docker & Kubernetes
-- ⚛️ React & développement moderne
-- 🐍 Python avancé
-- 🗄️ Architecture des bases de données
-- 🌐 Administration réseau
-- 🤖 Intelligence artificielle
+Environnement et outils de développement
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker" />
+</p>
 
-# 📫 Me contacter
+📈 Activité GitHub
 
-<div align="center">
+<p align="center">
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=amrjd279&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
+🐍 Contribution Graph
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Graph" />
+</p>
+
+🎯 Objectifs de développement
+
+Dans une démarche d'amélioration continue, je souhaite approfondir mes connaissances et développer mon expertise dans plusieurs domaines :
+
+Développement Web : approfondir React et les technologies modernes.
+Programmation : perfectionner mes compétences en Python et en Java.
+DevOps : maîtriser Docker et Kubernetes.
+Bases de données : approfondir la modélisation, la gestion et l'optimisation.
+Infrastructure : développer mes compétences en administration Linux et réseaux.
+Intelligence artificielle : explorer les technologies émergentes et leurs applications.
+🤝 Opportunités et collaboration
+
+Je suis particulièrement intéressé par les opportunités qui me permettront de :
+
+Mettre en pratique mes connaissances dans un contexte professionnel.
+Participer au développement de projets innovants.
+Collaborer avec des développeurs et des professionnels du secteur informatique.
+Acquérir une expérience enrichissante et développer de nouvelles compétences.
+Contribuer activement à la conception de solutions technologiques.
+
+Je reste ouvert aux échanges, aux collaborations et aux opportunités de développement professionnel.
+
+📬 Contact & Réseaux professionnels
+
+<p align="center">
 <a href="https://www.linkedin.com/in/amr-jaddad-605737395/">
-<img src="https://img.shields.io/badge/LinkedIn-Amr%20Jaddad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Amr%20Jaddad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
 <a href="https://amrjd279.github.io/Projet-CV-JS_jQuery/">
-<img src="https://img.shields.io/badge/Mon%20CV-Visiter-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Mon%20CV-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
 </a>
-
 <a href="https://github.com/amrjd279">
-<img src="https://img.shields.io/badge/GitHub-amrjd279-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-amrjd279-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
+</p>
 
-</div>
-
----
-
-<div align="center">
-
-### 💡 *« Transformer une idée en solution. »*
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=500&lines=Code+%F0%9F%92%BB;Learn+%F0%9F%A7%A0;Build+%F0%9F%9A%80;Improve+%F0%9F%94%A5;Repeat+%E2%9C%A8" alt="Typing animation"/>
-
-<br><br>
-
-⭐ **Merci d'avoir visité mon profil !** ⭐
-
-</div>
+<p align="center">
+<b>« L'excellence se construit par l'apprentissage continu, la persévérance et la volonté d'innover. »</b>
+<br/><br/>
+Développer mes compétences · Enrichir mon expérience · Contribuer à des projets innovants
+<br/><br/>
+<i>Building skills. Creating solutions. Shaping the future.</i>
+<br/><br/>
+<img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Collaboration-36BCF7?style=flat-square" />
+</p>
