@@ -1,9 +1,8 @@
 <h1 align="center">👍🏽 Hello, It's Amr </h1>
 <h3 align="center">Étudiant en Bachelier Informatique | Développement Web & Logiciel | Conception d’applications </h3>
 
-<p align="center">
-  <img src="https://demolab.com" alt="Spécialités" />
-</p>
+<img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/9c4c4ae4-acec-4157-9b11-204a37c20cd3" />
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amr-jaddad-605737395/">
