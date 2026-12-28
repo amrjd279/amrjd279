@@ -47,7 +47,8 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 **Bases de données**
 <p>
-  <img src="https://skillicons.dev" alt="Développement Web" />
+  <img src="https://skillicons.dev/icons?i=sql" alt="SQL" />
+  <img src="https://skillicons.dev/icons?i=mariadb" alt="MariaDB" />
 </p>
 
 **Systèmes, Cloud & DevOps**
