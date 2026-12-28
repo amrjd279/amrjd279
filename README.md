@@ -66,14 +66,6 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 ---
 
-### 🎯 Axes d'expertise & Objectifs
-
-* **Ingénierie logicielle & Web** : Conception d'API RESTful, architectures MVC et interfaces modernes sous React.
-* **DevOps & Cloud** : Conteneurisation (Docker/Kubernetes), intégration continue (CI/CD) et déploiement sur infrastructures Linux/AWS.
-* **Qualité & Sécurité** : Application des bonnes pratiques OWASP, gestion des versions sous Git et collaboration Agile.
-
----
-
 ### 📈 Activité GitHub
 
 <p align="center">
