@@ -36,7 +36,13 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 **Développement Web**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,réact"" alt="Développement Web" />
+  <p>
+  <img src="https://skillicons.dev" alt="HTML" />
+  <img src="https://skillicons.dev" alt="CSS" />
+  <img src="https://skillicons.dev" alt="JavaScript" />
+  <img src="https://skillicons.dev" alt="React" />
+</p>
+
 </p>
 
 **Bases de données**
