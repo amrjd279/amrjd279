@@ -1,4 +1,4 @@
-<img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/96208625-f490-44ff-9ac9-c66acbf41ef6" />
+<center><img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/96208625-f490-44ff-9ac9-c66acbf41ef6" /></center>
 
 <h3 align="center">Étudiant en Bachelier Informatique | Développement Web & Logiciel | Conception d’applications </h3>
 
