@@ -1,5 +1,5 @@
 <h1 align="center">👍🏽 Hello, It's Amr </h1>
-<h3 align="center">Étudiant en Bachelier Informatique (Bloc 3 – Option Développement) | Développeur Web & Full-Stack</h3>
+<h3 align="center">Étudiant en Bachelier Informatique | Développement Web & Logiciel | Conception d’applications </h3>
 
 <p align="center">
   <img src="https://demolab.com" alt="Spécialités" />
