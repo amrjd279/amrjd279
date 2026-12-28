@@ -1,4 +1,4 @@
-<h1 align="center">Amr Jaddad</h1>
+<h1 align="center">👍🏽 Hello, It's Amr </h1>
 <h3 align="center">Étudiant en Bachelier Informatique (Bloc 3 – Option Développement) | Développeur Web & Full-Stack</h3>
 
 <p align="center">
