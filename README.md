@@ -1,4 +1,4 @@
-<center><img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/96208625-f490-44ff-9ac9-c66acbf41ef6" /></center>
+<h1 align="center">👍🏽 Hello, It's Amr </h1>
 
 <h3 align="center">Étudiant en Bachelier Informatique | Développement Web & Logiciel | Conception d’applications </h3>
 
@@ -77,4 +77,5 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 <p align="center">
   🎯 <strong>Objectif :</strong> enrichir mon expérience et contribuer à des projets innovants.
+  <img width="800" height="200" alt="image" src="https://github.com/user-attachments/assets/96208625-f490-44ff-9ac9-c66acbf41ef6" />
 </p>
