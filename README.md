@@ -48,6 +48,8 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 **Bases de données**
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres " alt="postgres " />
+  <img src="https://skillicons.dev/icons?i=mariadb " alt="mariadb " /> 
 </p>
 
 **Systèmes, Cloud & DevOps**
@@ -60,7 +62,7 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 **Environnement & Outils**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,wampserver" alt="Outils" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Outils" />
 </p>
 
 ---
