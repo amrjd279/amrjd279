@@ -17,8 +17,7 @@
 
 ## 💻 Langages de programmation
 
-<table>
-<tr>
+
 <td align="center" width="120">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50"/>
@@ -147,8 +146,6 @@
 **Kubernetes**
 
 </td>
-</tr>
-</table>
 
 ---
 
