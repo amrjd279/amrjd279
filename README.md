@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://vercel.app" width="100%" alt="Bannière d'en-tête" />
-</p>
-
 <h1 align="center">👍🏽 Hello, It's Amr </h1>
 <h3 align="center">Étudiant en Bachelier Informatique | Développement Web & Logiciel | Conception d’applications </h3>
 
@@ -40,17 +36,27 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 **Développement Web**
 <p>
-  <img src="https://skillicons.dev" alt="Développement Web" />
+  <p>
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=react" alt="Réact" />
+</p>
+
 </p>
 
 **Bases de données**
 <p>
-  <img src="https://skillicons.dev" alt="Bases de données" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres  " alt="postgres  " /> 
 </p>
 
 **Systèmes, Cloud & DevOps**
 <p>
-  <img src="https://skillicons.dev" alt="Systèmes, Cloud et DevOps" />
+  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" />
 </p>
 
 **Environnement & Outils**
