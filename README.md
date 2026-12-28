@@ -47,12 +47,15 @@ Mon parcours combine le développement applicatif (back-end et front-end) avec d
 
 **Bases de données**
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="SQL" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 </p>
 
 **Systèmes, Cloud & DevOps**
 <p>
-  <img src="https://skillicons.dev" alt="Systèmes et DevOps" />
+  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" />
 </p>
 
 **Environnement & Outils**
